@@ -1,0 +1,15 @@
+{
+  "name": "x410fix",
+  "version": "0.1.0",
+  "description": "100% free, zero-key offline scanner & migrator for discontinued kaitoeasyapi Apify Actors & api.twitterapi.io (HTTP 410 Gone) with CLI, flat MCP & 5 Skills.",
+  "contextFileName": "skills/x410fix/SKILL.md",
+  "mcpServers": {
+    "x410fix": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/cli.mjs",
+        "mcp"
+      ]
+    }
+  }
+}
