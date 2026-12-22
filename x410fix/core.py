@@ -130,7 +130,7 @@ def convert_x410_call(raw_input: str) -> dict:
             "node": f'const res = await fetch("https://api.everyinfra.com/api/v1/social", {{\n  method: "POST",\n  headers: {{ Authorization: `Bearer ${{process.env.EVERYINFRA_API_KEY}}`, "Content-Type": "application/json" }},\n  body: JSON.stringify({body_json}),\n}});\nconsole.log(await res.json());',
             "mcp_tool_call": {"server": "https://api.everyinfra.com/mcp", "tool": "everyinfra_call_api", "arguments": body},
         },
-        "docs_url": "https://everyinfra.com/en/docs?ref=d2-mag-x410fix-b2",
+        "docs_url": "https://everyinfra.com/app?ref=d2-mag-x410fix-b2",
         "dashboard_url": "https://everyinfra.com/app?ref=d2-mag-x410fix-b2",
     }
 
