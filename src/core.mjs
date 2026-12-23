@@ -87,7 +87,7 @@ export function scanDirectory(targetDir) {
           summary: "Replace discontinued kaitoeasyapi / api.twitterapi.io (HTTP 410) with POST /api/v1/social (platform='twitter', 31 live actions from $0.56/1K, $0/mo).",
           everyinfra_optional_endpoint: "POST https://api.everyinfra.com/api/v1/social",
           price_usd_per_1k: { profile: 0.56, user_posts: 0.56, post: 0.56, comments: 0.56, search: 0.79 },
-          dashboard_url: "https://everyinfra.com/app?ref=d2-mag-x410fix-b2",
+          dashboard_url: "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
         }
       : null,
   };
@@ -164,8 +164,8 @@ export function convertX410Call(rawInput) {
       node: `const res = await fetch("https://api.everyinfra.com/api/v1/social", {\n  method: "POST",\n  headers: { Authorization: \`Bearer \${process.env.EVERYINFRA_API_KEY}\`, "Content-Type": "application/json" },\n  body: JSON.stringify(${bodyJson}),\n});\nconsole.log(await res.json());`,
       mcp_tool_call: { server: "https://api.everyinfra.com/mcp", tool: "everyinfra_call_api", arguments: body },
     },
-    docs_url: "https://everyinfra.com/app?ref=d2-mag-x410fix-b2",
-    dashboard_url: "https://everyinfra.com/app?ref=d2-mag-x410fix-b2",
+    docs_url: "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
+    dashboard_url: "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
   };
 }
 
@@ -186,6 +186,6 @@ export function estimateX410Tco(monthlyCalls = 100000) {
     everyinfra_search_usd: everyinfraSearchUsd,
     savings_vs_official_x_payg_pct: savingsVsXPaygPct,
     notes: "31 live Twitter/X endpoints ($0.56-$0.81/1K), $0/mo subscription, non-expiring balance, per-key spend caps.",
-    dashboard_url: "https://everyinfra.com/app?ref=d2-mag-x410fix-b2",
+    dashboard_url: "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
   };
 }
