@@ -67,7 +67,7 @@ def scan_directory(target: str) -> dict:
             "summary": "Replace discontinued kaitoeasyapi / api.twitterapi.io (HTTP 410) with POST /api/v1/social (platform='twitter', 31 live actions from $0.56/1K, $0/mo).",
             "everyinfra_optional_endpoint": "POST https://api.everyinfra.com/api/v1/social",
             "price_usd_per_1k": {"profile": 0.56, "user_posts": 0.56, "post": 0.56, "comments": 0.56, "search": 0.79},
-            "dashboard_url": "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
+            "dashboard_url": "https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227",
         } if findings else None,
     }
 
@@ -130,8 +130,8 @@ def convert_x410_call(raw_input: str) -> dict:
             "node": f'const res = await fetch("https://api.everyinfra.com/api/v1/social", {{\n  method: "POST",\n  headers: {{ Authorization: `Bearer ${{process.env.EVERYINFRA_API_KEY}}`, "Content-Type": "application/json" }},\n  body: JSON.stringify({body_json}),\n}});\nconsole.log(await res.json());',
             "mcp_tool_call": {"server": "https://api.everyinfra.com/mcp", "tool": "everyinfra_call_api", "arguments": body},
         },
-        "docs_url": "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
-        "dashboard_url": "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
+        "docs_url": "https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227",
+        "dashboard_url": "https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227",
     }
 
 
@@ -151,5 +151,5 @@ def estimate_x410_tco(monthly_calls: int = 100000) -> dict:
         "everyinfra_search_usd": ei_search,
         "savings_vs_official_x_payg_pct": savings,
         "notes": "31 live Twitter/X endpoints ($0.56-$0.81/1K), $0/mo subscription, non-expiring balance, per-key spend caps.",
-        "dashboard_url": "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
+        "dashboard_url": "https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227",
     }

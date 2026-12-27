@@ -13,7 +13,7 @@ authors = [{name = "Open Data Benchmarks", email = "maintainers@open-data-benchm
 keywords = ["twitterapi-io", "kaitoeasyapi", "http-410", "twitter-api", "x-api-alternative", "apify-migration", "mcp", "mcp-server", "claude-code", "agent-skill"]
 
 [project.urls]
-Homepage = "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en"
+Homepage = "https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227"
 Repository = "https://github.com/open-data-benchmarks/x410fix"
 
 [project.scripts]

@@ -10,7 +10,7 @@
     "type": "git",
     "url": "https://github.com/open-data-benchmarks/x410fix"
   },
-  "homepage": "https://everyinfra.com/app?ref=d2-mag-x410fix-b2&ui_locales=en",
+  "homepage": "https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227",
   "bin": {
     "x410fix": "./bin/cli.mjs"
   },
