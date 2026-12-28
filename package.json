@@ -1,7 +1,7 @@
 {
   "name": "x410fix",
   "mcpName": "io.github.open-data-benchmarks/x410fix",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "100% free, zero-key offline scanner & migrator for discontinued kaitoeasyapi Apify Actors & api.twitterapi.io (HTTP 410 Gone) with CLI, flat MCP & 5 Skills.",
   "type": "module",
   "license": "MIT",
