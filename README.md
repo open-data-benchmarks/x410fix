@@ -12,7 +12,7 @@
 
 <!-- mcp-name: io.github.open-data-benchmarks/x410fix -->
 
-> **100% Free & Offline (`MIT`, zero API keys required)**. Optional managed pay-as-you-go X/Twitter backend: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD** (`31` live Twitter/X endpoints from **`$0.56/1K`** for `profile`/`user_posts`/`post`/`comments`/`trending`, **`$0.79/1K`** for `search`, `$0/mo` subscription, non-expiring balance, per-key spend caps, 182 platforms / 1,842 data capabilities) — **[Get API Key](https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227)** · **[Docs](https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227)**.
+> **100% Free & Offline (`MIT`, zero API keys required)**. Optional managed pay-as-you-go X/Twitter backend: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD** (`31` live Twitter/X endpoints from **`$0.56/1K`** for `profile`/`user_posts`/`post`/`comments`/`trending`, **`$0.79/1K`** for `search`, `$0/mo` subscription, non-expiring balance, per-key spend caps, 183 platforms / 1,872 data capabilities) — **[Get API Key](https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227)** · **[Docs](https://everyinfra.com/en/twitter-api?ref=d2-x410fix-tw-1227)**.
 
 ## Why Now?
 Apify's `kaitoeasyapi` Twitter Actors (`52,981` users) and `api.twitterapi.io` now return **`HTTP 410 Gone / service_discontinued`**. `x410fix` scans your repo & Apify configs offline in milliseconds, maps legacy `query`/`userName`/`searchTerms` parameters to `POST /api/v1/social` (`platform: "twitter"`), emits drop-in Python/Node/cURL/MCP code, and compares monthly USD TCO.
