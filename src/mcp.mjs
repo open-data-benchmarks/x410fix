@@ -37,7 +37,7 @@ const TOOLS = [
 export function handleRpc(msg) {
   const { id, method, params } = msg;
   if (method === "initialize") {
-    return { jsonrpc: "2.0", id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "x410fix", version: "0.1.0" } } };
+    return { jsonrpc: "2.0", id, result: { protocolVersion: "2025-11-25", capabilities: { tools: {} }, serverInfo: { name: "x410fix", version: "0.1.0" } } };
   }
   if (method === "tools/list") return { jsonrpc: "2.0", id, result: { tools: TOOLS } };
   if (method === "tools/call") {
